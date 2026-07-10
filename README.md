@@ -26,7 +26,6 @@ to work on the messy signals of the real world.
 | **[mp-quic-go](https://github.com/givememonkblanc/mp-quic-go)** | Draft-21 **Multipath QUIC in Go** — per-path connection IDs & packet-number spaces, `PATH_*` frames, path-ID-mixed AEAD. Verified end-to-end on hardware over Wi-Fi + cellular. |
 | **[mpquic-amr](https://github.com/givememonkblanc/mpquic-amr)** | Adaptive MP-QUIC mobility framework on **Picoquic** — an RTT/Loss/Bandwidth **Path Quality Index** driving fast failover for **autonomous mobile robots**, validated on Raspberry Pi testbeds. |
 | **[aiot-quic-hybrid](https://github.com/givememonkblanc/aiot-quic-hybrid)** | **MQTT-over-QUIC** hybrid transport for edge AIoT — an ESP32-S3 presence sensor running on-device **TinyML**; reliable control on streams, loss-tolerant telemetry on datagrams. |
-| **[mQUIC](https://github.com/givememonkblanc/mQUIC)** | Picoquic / HTTP3 (**h3zero**) client-server in C with camera streaming, multipath, and **WebTransport**. |
 
 ### 👁️ Vision & ML — deep learning on real-world signals
 
