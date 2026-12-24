@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-systems-dea584?logo=rust&logoColor=black">
   <img alt="QUIC" src="https://img.shields.io/badge/QUIC-transport-5b21b6">
   <img alt="Go" src="https://img.shields.io/badge/Go-quic--go-00ADD8?logo=go&logoColor=white">
   <img alt="C" src="https://img.shields.io/badge/C-picoquic-283593">
@@ -18,6 +19,14 @@
 I work at the seam between **how bytes move** and **how machines decide** — pushing
 Multipath QUIC into mobility and edge networks, and putting deep-learning vision
 to work on the messy signals of the real world.
+
+### 🌊 Manta — Open-Source AI Coding Ecosystem
+
+| Project | What it is |
+|---|---|
+| **[manta-ide](https://github.com/givememonkblanc/manta-ide)** | **Parallel Git worktree desktop workspace** for coding agents — native Windows PowerShell (ConPTY), inline diff review comments sent straight to the agent, bundled Rust CLI, Apache-2.0. |
+| **[manta](https://github.com/givememonkblanc/manta)** | Scratch-built **Rust coding agent CLI** — full-screen `ratatui` TUI, parallel DAG tool execution, verified repair loops, and ACP server. |
+| **[remora](https://github.com/givememonkblanc/remora)** | **Local LLM gateway & cost router** — adaptive coding-model routing and usage telemetry for Manta CLI & IDE. |
 
 ### 🛰️ Transport — Multipath QUIC for mobility & edge
 
