@@ -27,6 +27,8 @@ to work on the messy signals of the real world.
 | **[manta-ide](https://github.com/givememonkblanc/manta-ide)** | **Parallel Git worktree desktop workspace** for coding agents — native Windows PowerShell (ConPTY), inline diff review comments sent straight to the agent, bundled Rust CLI, Apache-2.0. |
 | **[manta](https://github.com/givememonkblanc/manta)** | Scratch-built **Rust coding agent CLI** — full-screen `ratatui` TUI, parallel DAG tool execution, verified repair loops, and ACP server. |
 | **[remora](https://github.com/givememonkblanc/remora)** | **Local LLM gateway & cost router** — adaptive coding-model routing and usage telemetry for Manta CLI & IDE. |
+| **[fin](https://github.com/givememonkblanc/fin)** | **Local-first personal assistant** — approval cards before every action, SQLite audit log, single Rust binary bundling Manta CLI. |
+| **[manta-lab](https://github.com/givememonkblanc/manta-lab)** | **Evaluation & observation suite** — Coral (datasets), Arena (tool-choice benchmarks), Reef (traces), and Tide (monitoring). |
 
 ### 🛰️ Transport — Multipath QUIC for mobility & edge
 
