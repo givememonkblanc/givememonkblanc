@@ -28,7 +28,8 @@ to work on the messy signals of the real world.
 | **[manta](https://github.com/givememonkblanc/manta)** | Scratch-built **Rust coding agent CLI** — full-screen `ratatui` TUI, parallel DAG tool execution, verified repair loops, and ACP server. |
 | **[remora](https://github.com/givememonkblanc/remora)** | **Local LLM gateway & cost router** — adaptive coding-model routing and usage telemetry for Manta CLI & IDE. |
 | **[fin](https://github.com/givememonkblanc/fin)** | **Local-first personal assistant** — approval cards before every action, SQLite audit log, single Rust binary bundling Manta CLI. |
-| **[manta-lab](https://github.com/givememonkblanc/manta-lab)** | **Evaluation & observation suite** — Coral (datasets), Arena (tool-choice benchmarks), Reef (traces), and Tide (monitoring). |
+| **[manta-lab](https://github.com/givememonkblanc/manta-lab)** | **Evaluation & observation suite** — Coral (datasets), Arena (multi-turn & red-team benchmarks), Reef (traces & trajectory export), Tide (automated flywheel CI), and `manta-stack.sh`. |
+| **[manta-train](https://github.com/givememonkblanc/manta-train)** | **Model training & data flywheel** — PyTorch LoRA/QLoRA training, fail-closed trajectory curation, and zero-regression GGUF promotion/rollback for `remora-serving`. |
 
 ### 🛰️ Transport — Multipath QUIC for mobility & edge
 
