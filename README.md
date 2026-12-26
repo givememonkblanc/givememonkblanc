@@ -20,16 +20,20 @@ I work at the seam between **how bytes move** and **how machines decide** — pu
 Multipath QUIC into mobility and edge networks, and putting deep-learning vision
 to work on the messy signals of the real world.
 
-### 🌊 Manta — Open-Source AI Coding Ecosystem
+<p align="center">
+  <a href="https://github.com/givememonkblanc/manta"><img src="docs/brand/manta.svg" alt="Manta — Inside the AI stack" width="100%"></a>
+</p>
 
-| Project | What it is |
-|---|---|
-| **[manta-ide](https://github.com/givememonkblanc/manta-ide)** | **Parallel Git worktree desktop workspace** for coding agents — native Windows PowerShell (ConPTY), inline diff review comments sent straight to the agent, bundled Rust CLI, Apache-2.0. |
-| **[manta](https://github.com/givememonkblanc/manta)** | Scratch-built **Rust coding agent CLI** — full-screen `ratatui` TUI, parallel DAG tool execution, verified repair loops, and ACP server. |
-| **[remora](https://github.com/givememonkblanc/remora)** | **Local LLM gateway & cost router** — adaptive coding-model routing and usage telemetry for Manta CLI & IDE. |
-| **[fin](https://github.com/givememonkblanc/fin)** | **Local-first personal assistant** — approval cards before every action, SQLite audit log, single Rust binary bundling Manta CLI. |
-| **[manta-lab](https://github.com/givememonkblanc/manta-lab)** | **Evaluation & observation suite** — Coral (datasets), Arena (multi-turn & red-team benchmarks), Reef (traces & trajectory export), Tide (automated flywheel CI), and `manta-stack.sh`. |
-| **[manta-train](https://github.com/givememonkblanc/manta-train)** | **Model training & data flywheel** — PyTorch LoRA/QLoRA training, fail-closed trajectory curation, and zero-regression GGUF promotion/rollback for `remora-serving`. |
+<h3 align="center">Manta — AI Coding Ecosystem</h3>
+
+| Project | What it does |
+| --- | --- |
+| **[Manta CLI](https://github.com/givememonkblanc/manta)** | Run the Rust coding agent in a terminal or CI. Use <code>--verify</code> to check repairs against your tests. |
+| **[Manta IDE](https://github.com/givememonkblanc/manta-ide)** | Run agents in parallel Git worktrees and send review comments directly from the diff. |
+| **[Remora](https://github.com/givememonkblanc/remora)** | Route requests between local models and hosted APIs, then inspect usage and cost per call. |
+| **[Fin](https://github.com/givememonkblanc/fin)** | Delegate tasks to a local assistant, approve calls and bookings, and review the SQLite audit log. |
+| **[Manta Lab](https://github.com/givememonkblanc/manta-lab)** | Version datasets in Coral, compare agents in Arena, trace tool calls in Reef and automate checks with Tide. |
+| **Manta Train** (private) | Fine-tune models with LoRA or QLoRA, evaluate GGUF releases and roll back deployments. |
 
 ### 🛰️ Transport — Multipath QUIC for mobility & edge
 
